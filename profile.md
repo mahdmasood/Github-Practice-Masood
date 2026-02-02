@@ -11,3 +11,6 @@ Mahammad Masood
 - Backend fundamentals
 ## Fun Fact
 I enjoy playing Games and using my laptop.
+## Hobbies
+- Coding small projects
+- Reading tech blogs
